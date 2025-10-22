@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156361014407",
+    "project_id": "hadhir-c0713",
+    "storage_bucket": "hadhir-c0713.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156361014407:android:5b628e0b26f819a5644c22",
+        "android_client_info": {
+          "package_name": "com.ibrohim.hadhirapps.hadhirapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxejZmUSbzDbonvDrm0O_G_MwiP4kdSPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
